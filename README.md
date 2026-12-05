@@ -1,27 +1,34 @@
 # ADMulti | Steven Oliveira
 
-**Software, sistemas e automação para desafios reais.**
+**Gestão, tecnologia e inteligência operacional.**
 
-A ADMulti é a iniciativa profissional de Steven Oliveira voltada ao desenvolvimento de soluções digitais, à integração de sistemas e à automação de processos. Seu portfólio apresenta projetos, experiências e estudos de caso que conectam conhecimento técnico às necessidades reais de pessoas e empresas.
+A ADMulti atua na interseção entre gestão administrativa, inteligência operacional e tecnologia, desenvolvendo soluções que conectam as necessidades reais das empresas à capacidade de transformação dos recursos digitais.
+
+Com uma abordagem multidisciplinar, combina análise de processos, organização de informações, desenvolvimento de software e automação para melhorar a produtividade, reduzir desperdícios e apoiar a tomada de decisão.
 
 **Site oficial:** [www.admulti.com.br](https://www.admulti.com.br)
 
 ## Áreas de atuação
 
-- **Desenvolvimento de software:** aplicações web, interfaces e ferramentas digitais.
-- **Sistemas e integrações:** integração de serviços, APIs e organização de informações.
-- **Automação de processos:** redução de tarefas manuais e melhoria de fluxos operacionais.
-- **Dados e análise de sistemas:** estruturação de informações, levantamento de requisitos e apoio à tomada de decisão.
+- **Gestão administrativa e operacional:** organização de rotinas, mapeamento de processos e melhoria de fluxos de trabalho.
+- **Consultoria e soluções empresariais:** diagnóstico de necessidades e planejamento de soluções adequadas à realidade de cada negócio.
+- **Desenvolvimento de software:** aplicações web, sistemas personalizados e ferramentas digitais.
+- **Automação e integração:** redução de atividades repetitivas e integração de sistemas.
+- **Dados e inteligência operacional:** estruturação de informações, indicadores e apoio à tomada de decisão.
 
 ## Portfólio
 
-O portfólio reúne projetos autorais, soluções desenvolvidas e iniciativas em evolução. Os estudos de caso apresentam, conforme a maturidade de cada projeto, os desafios identificados, as soluções propostas, as tecnologias utilizadas e os resultados documentados.
+O portfólio reúne projetos autorais, soluções desenvolvidas e iniciativas em evolução. Os estudos de caso apresentam, conforme a maturidade de cada projeto, o contexto empresarial, os desafios operacionais, as soluções propostas, as tecnologias utilizadas e os resultados documentados.
 
 [Conheça os projetos](https://www.admulti.com.br/projetos/)
 
-## Abordagem de trabalho
+## Nossa abordagem
 
-O desenvolvimento é orientado pela compreensão do problema, pelo planejamento da solução, pela implementação e pela validação contínua. O objetivo é construir ferramentas úteis, sustentáveis e adequadas ao contexto em que serão utilizadas.
+**Compreender o negócio antes de desenvolver a solução.**
+
+A tecnologia é utilizada como instrumento de transformação empresarial, conectando estratégia, gestão e execução técnica.
+
+Nossa abordagem envolve diagnóstico, planejamento, implementação, validação e melhoria contínua, com foco nas necessidades de cada negócio.
 
 ## Tecnologias
 
