@@ -1,4 +1,5 @@
 import { audioMarketPlus } from './data/audio-market-plus'
+import { cinemaClube } from './data/cinemaclube'
 import { desenvolvimentoWeb } from './data/desenvolvimento-web'
 import { dropboxManager } from './data/dropbox-manager'
 import { laboratorio } from './data/laboratorio'
@@ -12,6 +13,7 @@ export const projects: Project[] = [
   desenvolvimentoWeb,
   laboratorio,
   studioZileideRocha,
+  cinemaClube,
 ]
 
 export * from './queries'
