@@ -1,6 +1,6 @@
 'use client'
 
-import { useRef, useState, type FormEvent } from 'react'
+import { useEffect, useRef, useState, type FormEvent } from 'react'
 import { budgets, services, selectedDetails, validateDraft, type QuoteDraft, type ServiceId } from '@/lib/quote-draft'
 
 function Field({ name, label, type = 'text', required = false, maxLength = 180, placeholder, autoComplete }: {
@@ -12,6 +12,8 @@ function SelectField({ name, label, options }: { name: string; label: string; op
   return <label className="quote-field" htmlFor={name}><span>{label}</span><select id={name} name={name} defaultValue=""><option value="">Selecione (opcional)</option>{options.map(option => <option key={option}>{option}</option>)}</select></label>
 }
 export default function QuoteForm() {
+  const [ready, setReady] = useState(false)
+  useEffect(() => { setReady(true) }, [])
   const [selected, setSelected] = useState<ServiceId[]>([])
   const [errors, setErrors] = useState<string[]>([])
   const [draft, setDraft] = useState<QuoteDraft | null>(null)
@@ -50,6 +52,8 @@ export default function QuoteForm() {
   const has = (id: ServiceId) => selected.includes(id)
   return <div className="quote-layout">
     <form ref={formRef} className="quote-form" onSubmit={review} onChange={() => { setDraft(null); setErrors([]) }}>
+      <fieldset disabled={!ready} className="quote-form-fields" aria-label="Formulário de orçamento">
+      <noscript><p>Ative o JavaScript para utilizar esta prévia. Nenhum dado será enviado.</p></noscript>
       <div className="quote-block">
         <p className="eyebrow">01 / SOLUÇÕES</p>
         <fieldset><legend>O que sua empresa precisa? *</legend><p>Escolha uma ou mais soluções. Vamos adaptar as perguntas ao seu interesse.</p>
@@ -95,6 +99,7 @@ export default function QuoteForm() {
         <div className="button-row"><button className="button primary" type="submit">Revisar solicitação</button><button type="button" className="button secondary" onClick={reset}>Limpar</button></div>
         <p className="quote-note">Modo de demonstração: o envio real será disponibilizado após a integração.</p>
       </div>
+      </fieldset>
     </form>
     <aside className="quote-aside">
       <div className="quote-summary"><p className="eyebrow">ADMulti / PRÉVIA</p><h2>Sua seleção</h2>
