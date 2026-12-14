@@ -7,7 +7,7 @@ import { useEffect, useRef, useState } from 'react'
 import { ThemeToggle } from './theme-toggle'
 import { getContactHref, siteConfig } from '@/lib/site-config'
 
-const nav = [{ href: '/', label: 'Início' }, { href: '/projetos', label: 'Projetos' }, { href: '/sobre', label: 'Sobre' }, { href: '/contato', label: 'Contato' }]
+const nav = [{ href: '/', label: 'Início' }, { href: '/projetos', label: 'Projetos' }, { href: '/sobre', label: 'Sobre' }, { href: '/contato', label: 'Contato' }, { href: '/orcamento', label: 'Orçamento' }]
 
 export function Header() {
   const pathname = usePathname()
